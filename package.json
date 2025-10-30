@@ -1,0 +1,32 @@
+{
+  "name": "bxson-language-support",
+  "displayName": "BXSON language support",
+  "description": "Syntax highlight helper for BXSON",
+  "version": "0.0.1",
+  "repository": "https://github.com/irammini/bxson-language-support",
+  "license": "MIT",
+  "author": {
+    "name": "Teaserverse",
+    "email": "contact@teaserverse.online",
+    "url": "https://teaserverse.online"
+  },
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "bxson",
+      "aliases": ["BXSON", "bxson"],
+      "extensions": [".bxson"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "bxson",
+      "scopeName": "source.bxson",
+      "path": "./syntaxes/bxson.tmLanguage"
+    }]
+  }
+}
